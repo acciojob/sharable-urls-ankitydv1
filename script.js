@@ -11,7 +11,7 @@
             if (nameInput.value.trim() !== "") {
                 params.append("name", nameInput.value.trim());
             }
-
+			
             if (yearInput.value !== "") {
                 params.append("year", yearInput.value);
             }
